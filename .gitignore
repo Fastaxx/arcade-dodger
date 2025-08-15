@@ -1,0 +1,43 @@
+# --- Node / Package managers ---
+node_modules/
+# Ne PAS ignorer le lockfile : on le commit pour figer les versions
+# package-lock.json
+# pnpm-lock.yaml
+# yarn.lock
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# --- Build / Caches ---
+dist/
+build/
+.cache/
+.tmp/
+.temp/
+.vite/
+.eslintcache
+*.tsbuildinfo
+
+# Tests / Coverage
+coverage/
+.nyc_output/
+
+# --- Environnements ---
+.env
+.env.local
+.env.*.local
+# Garder un exemple committé
+!.env.example
+
+# --- OS / éditeurs ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
